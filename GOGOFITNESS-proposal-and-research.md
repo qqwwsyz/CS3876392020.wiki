@@ -7,6 +7,7 @@
  About the users we are targeting. Firstly, our application is targeting to the exercise beginners. You know some people have no idea about what kind of exercise they should to do and they also have some problems about non-standard movements. Second, we built this application for the person who likes to share their lives.  In this application, you can chat with your friends and then share your exercise. Last but not least, this is an application for the people who are too stressed. For example, if you are an office worker or a person who was struggled in planning you exercise, this application has already made a time schedule for you. And you know because of the Corona virus, a lot of gyms were closed these days, so we only added some exercises that we can do at home.
 
 3.	******What are the major features of the solution? List the features.******
+
 1.Exercise tutorials 2.Check List 3.BMI Calculator 4.Personal trainer chat service
 
 4.	******How is this solution unique? How does it relate to existing solutions on the market? What are 3 solutions similar or related to what you want to do in the Google Play Store. Do the research and know that you are probably not reinventing the wheel!******
