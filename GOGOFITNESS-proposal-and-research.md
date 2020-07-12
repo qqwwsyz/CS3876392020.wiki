@@ -18,3 +18,8 @@
 
         Android studio，Min sdk 17，Target sdk 29 and Material Design
 
+6. Pen & Paper Design
+
+
+![](https://github.com/qqwwsyz/CS3876392020/blob/master/pp1.jpg)
+![](https://github.com/qqwwsyz/CS3876392020/blob/master/pp2.jpg)
